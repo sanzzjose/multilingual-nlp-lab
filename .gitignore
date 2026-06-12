@@ -1,0 +1,27 @@
+# ----- Materiales de referencia (no se versionan) -----
+# Cuadernos y datos originales que se usan solo como apoyo local de estudio.
+/PRACTICAS/
+/PLN-ExamenPractico-2025-0602/
+/PLN-ExamenPractico-2026-0602/
+/clinc.csv
+
+# ----- Datos pesados y artefactos derivados -----
+*.pkl
+*.zip
+*.h5
+*.keras
+*.npz
+*.joblib
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ----- Entornos y sistema -----
+.DS_Store
+Thumbs.db
+.vscode/

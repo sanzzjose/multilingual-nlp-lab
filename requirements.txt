@@ -1,0 +1,10 @@
+# Dependencias del laboratorio de PLN.
+# Sin versiones fijadas aqui de forma deliberada: la version exacta de cada
+# libreria usada en un experimento se registra junto a ese experimento.
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+nltk
+tensorflow
